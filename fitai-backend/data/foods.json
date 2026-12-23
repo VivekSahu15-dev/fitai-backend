@@ -1,0 +1,991 @@
+[
+    {
+        "slug": "whole_wheat_roti",
+        "name": "Whole wheat roti",
+        "aliases": [
+            "chapati",
+            "phulka",
+            "roti"
+        ],
+        "category": "grains",
+        "dietType": "vegan",
+        "allergens": [
+            "gluten"
+        ],
+        "calories": 290,
+        "proteinG": 9.5,
+        "carbsG": 54,
+        "fatG": 4,
+        "fiberG": 7,
+        "servings": [
+            {
+                "label": "1 roti",
+                "grams": 40
+            }
+        ]
+    },
+    {
+        "slug": "plain_paratha",
+        "name": "Plain paratha",
+        "aliases": [
+            "paratha"
+        ],
+        "category": "grains",
+        "dietType": "vegetarian",
+        "allergens": [
+            "gluten",
+            "milk"
+        ],
+        "calories": 320,
+        "proteinG": 7.5,
+        "carbsG": 45,
+        "fatG": 12,
+        "fiberG": 4,
+        "servings": [
+            {
+                "label": "1 paratha",
+                "grams": 70
+            }
+        ]
+    },
+    {
+        "slug": "white_rice_cooked",
+        "name": "White rice, cooked",
+        "aliases": [
+            "chawal",
+            "steamed rice"
+        ],
+        "category": "grains",
+        "dietType": "vegan",
+        "allergens": [],
+        "calories": 130,
+        "proteinG": 2.7,
+        "carbsG": 28,
+        "fatG": 0.3,
+        "fiberG": 0.4,
+        "servings": [
+            {
+                "label": "1 katori",
+                "grams": 150
+            },
+            {
+                "label": "1 cup",
+                "grams": 160
+            }
+        ]
+    },
+    {
+        "slug": "brown_rice_cooked",
+        "name": "Brown rice, cooked",
+        "aliases": [
+            "brown chawal"
+        ],
+        "category": "grains",
+        "dietType": "vegan",
+        "allergens": [],
+        "calories": 123,
+        "proteinG": 2.7,
+        "carbsG": 25.6,
+        "fatG": 1,
+        "fiberG": 1.6,
+        "servings": [
+            {
+                "label": "1 katori",
+                "grams": 150
+            }
+        ]
+    },
+    {
+        "slug": "rolled_oats",
+        "name": "Rolled oats, dry",
+        "aliases": [
+            "oats"
+        ],
+        "category": "grains",
+        "dietType": "vegan",
+        "allergens": [
+            "gluten"
+        ],
+        "calories": 389,
+        "proteinG": 16.9,
+        "carbsG": 66,
+        "fatG": 6.9,
+        "fiberG": 10.6,
+        "servings": [
+            {
+                "label": "1/2 cup",
+                "grams": 40
+            }
+        ]
+    },
+    {
+        "slug": "poha_cooked",
+        "name": "Poha, cooked with vegetables",
+        "aliases": [
+            "flattened rice"
+        ],
+        "category": "breakfast",
+        "dietType": "vegan",
+        "allergens": [
+            "peanuts"
+        ],
+        "calories": 120,
+        "proteinG": 2.5,
+        "carbsG": 22,
+        "fatG": 2.5,
+        "fiberG": 1.5,
+        "servings": [
+            {
+                "label": "1 plate",
+                "grams": 200
+            }
+        ]
+    },
+    {
+        "slug": "idli",
+        "name": "Idli",
+        "aliases": [
+            "steamed rice cake"
+        ],
+        "category": "breakfast",
+        "dietType": "vegan",
+        "allergens": [],
+        "calories": 135,
+        "proteinG": 4,
+        "carbsG": 28,
+        "fatG": 0.5,
+        "fiberG": 1,
+        "servings": [
+            {
+                "label": "1 idli",
+                "grams": 40
+            }
+        ]
+    },
+    {
+        "slug": "plain_dosa",
+        "name": "Plain dosa",
+        "aliases": [
+            "dosai"
+        ],
+        "category": "breakfast",
+        "dietType": "vegan",
+        "allergens": [],
+        "calories": 168,
+        "proteinG": 3.9,
+        "carbsG": 29,
+        "fatG": 3.7,
+        "fiberG": 1.2,
+        "servings": [
+            {
+                "label": "1 dosa",
+                "grams": 80
+            }
+        ]
+    },
+    {
+        "slug": "whole_wheat_bread",
+        "name": "Whole wheat bread",
+        "aliases": [
+            "brown bread"
+        ],
+        "category": "grains",
+        "dietType": "vegan",
+        "allergens": [
+            "gluten"
+        ],
+        "calories": 250,
+        "proteinG": 12.5,
+        "carbsG": 43,
+        "fatG": 3.4,
+        "fiberG": 7,
+        "servings": [
+            {
+                "label": "1 slice",
+                "grams": 28
+            }
+        ]
+    },
+    {
+        "slug": "whole_wheat_atta",
+        "name": "Whole wheat flour",
+        "aliases": [
+            "atta"
+        ],
+        "category": "grains",
+        "dietType": "vegan",
+        "allergens": [
+            "gluten"
+        ],
+        "calories": 340,
+        "proteinG": 13.2,
+        "carbsG": 72,
+        "fatG": 2.5,
+        "fiberG": 10.7,
+        "servings": [
+            {
+                "label": "1/4 cup",
+                "grams": 30
+            }
+        ]
+    },
+    {
+        "slug": "besan",
+        "name": "Gram flour",
+        "aliases": [
+            "besan",
+            "chickpea flour"
+        ],
+        "category": "grains",
+        "dietType": "vegan",
+        "allergens": [],
+        "calories": 387,
+        "proteinG": 22.4,
+        "carbsG": 57.8,
+        "fatG": 6.7,
+        "fiberG": 10.8,
+        "servings": [
+            {
+                "label": "1/4 cup",
+                "grams": 30
+            }
+        ]
+    },
+    {
+        "slug": "toor_dal_cooked",
+        "name": "Toor dal, cooked",
+        "aliases": [
+            "arhar dal",
+            "dal",
+            "tuvar dal"
+        ],
+        "category": "pulses",
+        "dietType": "vegan",
+        "allergens": [],
+        "calories": 105,
+        "proteinG": 6.5,
+        "carbsG": 16,
+        "fatG": 1.8,
+        "fiberG": 3,
+        "servings": [
+            {
+                "label": "1 katori",
+                "grams": 150
+            }
+        ]
+    },
+    {
+        "slug": "moong_dal_cooked",
+        "name": "Moong dal, cooked",
+        "aliases": [
+            "mung dal",
+            "yellow dal"
+        ],
+        "category": "pulses",
+        "dietType": "vegan",
+        "allergens": [],
+        "calories": 105,
+        "proteinG": 7,
+        "carbsG": 19,
+        "fatG": 0.4,
+        "fiberG": 7.6,
+        "servings": [
+            {
+                "label": "1 katori",
+                "grams": 150
+            }
+        ]
+    },
+    {
+        "slug": "chana_boiled",
+        "name": "Chickpeas, boiled",
+        "aliases": [
+            "chana",
+            "kabuli chana",
+            "chole"
+        ],
+        "category": "pulses",
+        "dietType": "vegan",
+        "allergens": [],
+        "calories": 164,
+        "proteinG": 8.9,
+        "carbsG": 27.4,
+        "fatG": 2.6,
+        "fiberG": 7.6,
+        "servings": [
+            {
+                "label": "1 katori",
+                "grams": 120
+            }
+        ]
+    },
+    {
+        "slug": "rajma_boiled",
+        "name": "Kidney beans, boiled",
+        "aliases": [
+            "rajma"
+        ],
+        "category": "pulses",
+        "dietType": "vegan",
+        "allergens": [],
+        "calories": 127,
+        "proteinG": 8.7,
+        "carbsG": 22.8,
+        "fatG": 0.5,
+        "fiberG": 6.4,
+        "servings": [
+            {
+                "label": "1 katori",
+                "grams": 150
+            }
+        ]
+    },
+    {
+        "slug": "soya_chunks_dry",
+        "name": "Soya chunks, dry",
+        "aliases": [
+            "soya nuggets",
+            "meal maker"
+        ],
+        "category": "pulses",
+        "dietType": "vegan",
+        "allergens": [
+            "soy"
+        ],
+        "calories": 345,
+        "proteinG": 52,
+        "carbsG": 33,
+        "fatG": 0.5,
+        "fiberG": 13,
+        "servings": [
+            {
+                "label": "1 handful",
+                "grams": 30
+            }
+        ]
+    },
+    {
+        "slug": "moong_sprouts",
+        "name": "Moong sprouts",
+        "aliases": [
+            "sprouts"
+        ],
+        "category": "pulses",
+        "dietType": "vegan",
+        "allergens": [],
+        "calories": 30,
+        "proteinG": 3,
+        "carbsG": 5.9,
+        "fatG": 0.2,
+        "fiberG": 1.8,
+        "servings": [
+            {
+                "label": "1 katori",
+                "grams": 100
+            }
+        ]
+    },
+    {
+        "slug": "paneer",
+        "name": "Paneer",
+        "aliases": [
+            "cottage cheese"
+        ],
+        "category": "dairy",
+        "dietType": "vegetarian",
+        "allergens": [
+            "milk"
+        ],
+        "calories": 265,
+        "proteinG": 18.3,
+        "carbsG": 1.2,
+        "fatG": 20.8,
+        "fiberG": 0,
+        "servings": [
+            {
+                "label": "1 cube (25 g)",
+                "grams": 25
+            },
+            {
+                "label": "100 g",
+                "grams": 100
+            }
+        ]
+    },
+    {
+        "slug": "curd_full_fat",
+        "name": "Curd, full fat",
+        "aliases": [
+            "dahi",
+            "yogurt"
+        ],
+        "category": "dairy",
+        "dietType": "vegetarian",
+        "allergens": [
+            "milk"
+        ],
+        "calories": 61,
+        "proteinG": 3.5,
+        "carbsG": 4.7,
+        "fatG": 3.3,
+        "fiberG": 0,
+        "servings": [
+            {
+                "label": "1 katori",
+                "grams": 150
+            }
+        ]
+    },
+    {
+        "slug": "greek_yogurt_plain",
+        "name": "Greek yogurt, plain low fat",
+        "aliases": [
+            "hung curd"
+        ],
+        "category": "dairy",
+        "dietType": "vegetarian",
+        "allergens": [
+            "milk"
+        ],
+        "calories": 59,
+        "proteinG": 10.2,
+        "carbsG": 3.6,
+        "fatG": 0.4,
+        "fiberG": 0,
+        "servings": [
+            {
+                "label": "1 katori",
+                "grams": 150
+            }
+        ]
+    },
+    {
+        "slug": "toned_milk",
+        "name": "Toned milk",
+        "aliases": [
+            "doodh",
+            "milk"
+        ],
+        "category": "dairy",
+        "dietType": "vegetarian",
+        "allergens": [
+            "milk"
+        ],
+        "calories": 58,
+        "proteinG": 3.1,
+        "carbsG": 4.7,
+        "fatG": 3,
+        "fiberG": 0,
+        "servings": [
+            {
+                "label": "1 glass (240 ml)",
+                "grams": 247
+            }
+        ]
+    },
+    {
+        "slug": "whey_protein",
+        "name": "Whey protein powder",
+        "aliases": [
+            "whey"
+        ],
+        "category": "supplements",
+        "dietType": "vegetarian",
+        "allergens": [
+            "milk"
+        ],
+        "calories": 400,
+        "proteinG": 80,
+        "carbsG": 8,
+        "fatG": 6,
+        "fiberG": 0,
+        "servings": [
+            {
+                "label": "1 scoop",
+                "grams": 30
+            }
+        ]
+    },
+    {
+        "slug": "egg_boiled",
+        "name": "Egg, boiled",
+        "aliases": [
+            "anda",
+            "whole egg"
+        ],
+        "category": "eggs",
+        "dietType": "eggetarian",
+        "allergens": [
+            "egg"
+        ],
+        "calories": 155,
+        "proteinG": 12.6,
+        "carbsG": 1.1,
+        "fatG": 10.6,
+        "fiberG": 0,
+        "servings": [
+            {
+                "label": "1 egg",
+                "grams": 50
+            }
+        ]
+    },
+    {
+        "slug": "egg_white",
+        "name": "Egg white",
+        "aliases": [
+            "anda safed"
+        ],
+        "category": "eggs",
+        "dietType": "eggetarian",
+        "allergens": [
+            "egg"
+        ],
+        "calories": 52,
+        "proteinG": 10.9,
+        "carbsG": 0.7,
+        "fatG": 0.2,
+        "fiberG": 0,
+        "servings": [
+            {
+                "label": "1 egg white",
+                "grams": 33
+            }
+        ]
+    },
+    {
+        "slug": "chicken_breast_cooked",
+        "name": "Chicken breast, cooked",
+        "aliases": [
+            "chicken"
+        ],
+        "category": "meat",
+        "dietType": "non_vegetarian",
+        "allergens": [],
+        "calories": 165,
+        "proteinG": 31,
+        "carbsG": 0,
+        "fatG": 3.6,
+        "fiberG": 0,
+        "servings": [
+            {
+                "label": "1 palm-sized piece",
+                "grams": 120
+            }
+        ]
+    },
+    {
+        "slug": "fish_cooked",
+        "name": "White fish, cooked",
+        "aliases": [
+            "rohu",
+            "basa",
+            "machli"
+        ],
+        "category": "meat",
+        "dietType": "non_vegetarian",
+        "allergens": [
+            "fish"
+        ],
+        "calories": 120,
+        "proteinG": 20,
+        "carbsG": 0,
+        "fatG": 4,
+        "fiberG": 0,
+        "servings": [
+            {
+                "label": "1 fillet",
+                "grams": 120
+            }
+        ]
+    },
+    {
+        "slug": "spinach_cooked",
+        "name": "Spinach, cooked",
+        "aliases": [
+            "palak"
+        ],
+        "category": "vegetables",
+        "dietType": "vegan",
+        "allergens": [],
+        "calories": 23,
+        "proteinG": 3,
+        "carbsG": 3.8,
+        "fatG": 0.3,
+        "fiberG": 2.4,
+        "servings": [
+            {
+                "label": "1 katori",
+                "grams": 100
+            }
+        ]
+    },
+    {
+        "slug": "mixed_veg_sabzi",
+        "name": "Mixed vegetable sabzi",
+        "aliases": [
+            "sabzi",
+            "mixed veg"
+        ],
+        "category": "vegetables",
+        "dietType": "vegan",
+        "allergens": [],
+        "calories": 70,
+        "proteinG": 2,
+        "carbsG": 8,
+        "fatG": 3.5,
+        "fiberG": 3,
+        "servings": [
+            {
+                "label": "1 katori",
+                "grams": 120
+            }
+        ]
+    },
+    {
+        "slug": "cucumber",
+        "name": "Cucumber",
+        "aliases": [
+            "kheera"
+        ],
+        "category": "vegetables",
+        "dietType": "vegan",
+        "allergens": [],
+        "calories": 15,
+        "proteinG": 0.7,
+        "carbsG": 3.6,
+        "fatG": 0.1,
+        "fiberG": 0.5,
+        "servings": [
+            {
+                "label": "1 medium",
+                "grams": 150
+            }
+        ]
+    },
+    {
+        "slug": "tomato",
+        "name": "Tomato",
+        "aliases": [
+            "tamatar"
+        ],
+        "category": "vegetables",
+        "dietType": "vegan",
+        "allergens": [],
+        "calories": 18,
+        "proteinG": 0.9,
+        "carbsG": 3.9,
+        "fatG": 0.2,
+        "fiberG": 1.2,
+        "servings": [
+            {
+                "label": "1 medium",
+                "grams": 120
+            }
+        ]
+    },
+    {
+        "slug": "onion",
+        "name": "Onion",
+        "aliases": [
+            "pyaz"
+        ],
+        "category": "vegetables",
+        "dietType": "vegan",
+        "allergens": [],
+        "calories": 40,
+        "proteinG": 1.1,
+        "carbsG": 9.3,
+        "fatG": 0.1,
+        "fiberG": 1.7,
+        "servings": [
+            {
+                "label": "1 medium",
+                "grams": 110
+            }
+        ]
+    },
+    {
+        "slug": "potato_boiled",
+        "name": "Potato, boiled",
+        "aliases": [
+            "aloo"
+        ],
+        "category": "vegetables",
+        "dietType": "vegan",
+        "allergens": [],
+        "calories": 87,
+        "proteinG": 1.9,
+        "carbsG": 20,
+        "fatG": 0.1,
+        "fiberG": 1.8,
+        "servings": [
+            {
+                "label": "1 medium",
+                "grams": 150
+            }
+        ]
+    },
+    {
+        "slug": "sweet_potato_boiled",
+        "name": "Sweet potato, boiled",
+        "aliases": [
+            "shakarkandi"
+        ],
+        "category": "vegetables",
+        "dietType": "vegan",
+        "allergens": [],
+        "calories": 76,
+        "proteinG": 1.4,
+        "carbsG": 17.7,
+        "fatG": 0.1,
+        "fiberG": 2.5,
+        "servings": [
+            {
+                "label": "1 medium",
+                "grams": 150
+            }
+        ]
+    },
+    {
+        "slug": "banana",
+        "name": "Banana",
+        "aliases": [
+            "kela"
+        ],
+        "category": "fruits",
+        "dietType": "vegan",
+        "allergens": [],
+        "calories": 89,
+        "proteinG": 1.1,
+        "carbsG": 22.8,
+        "fatG": 0.3,
+        "fiberG": 2.6,
+        "servings": [
+            {
+                "label": "1 medium",
+                "grams": 118
+            }
+        ]
+    },
+    {
+        "slug": "apple",
+        "name": "Apple",
+        "aliases": [
+            "seb"
+        ],
+        "category": "fruits",
+        "dietType": "vegan",
+        "allergens": [],
+        "calories": 52,
+        "proteinG": 0.3,
+        "carbsG": 13.8,
+        "fatG": 0.2,
+        "fiberG": 2.4,
+        "servings": [
+            {
+                "label": "1 medium",
+                "grams": 180
+            }
+        ]
+    },
+    {
+        "slug": "papaya",
+        "name": "Papaya",
+        "aliases": [
+            "papita"
+        ],
+        "category": "fruits",
+        "dietType": "vegan",
+        "allergens": [],
+        "calories": 43,
+        "proteinG": 0.5,
+        "carbsG": 10.8,
+        "fatG": 0.3,
+        "fiberG": 1.7,
+        "servings": [
+            {
+                "label": "1 katori",
+                "grams": 150
+            }
+        ]
+    },
+    {
+        "slug": "almonds",
+        "name": "Almonds",
+        "aliases": [
+            "badam"
+        ],
+        "category": "nuts_seeds",
+        "dietType": "vegan",
+        "allergens": [
+            "nuts"
+        ],
+        "calories": 579,
+        "proteinG": 21.2,
+        "carbsG": 21.6,
+        "fatG": 49.9,
+        "fiberG": 12.5,
+        "servings": [
+            {
+                "label": "10 almonds",
+                "grams": 12
+            }
+        ]
+    },
+    {
+        "slug": "peanuts_roasted",
+        "name": "Peanuts, roasted",
+        "aliases": [
+            "moongfali",
+            "groundnuts"
+        ],
+        "category": "nuts_seeds",
+        "dietType": "vegan",
+        "allergens": [
+            "peanuts"
+        ],
+        "calories": 585,
+        "proteinG": 23.7,
+        "carbsG": 21.5,
+        "fatG": 49.7,
+        "fiberG": 8,
+        "servings": [
+            {
+                "label": "1 handful",
+                "grams": 30
+            }
+        ]
+    },
+    {
+        "slug": "peanut_butter",
+        "name": "Peanut butter",
+        "aliases": [],
+        "category": "nuts_seeds",
+        "dietType": "vegan",
+        "allergens": [
+            "peanuts"
+        ],
+        "calories": 588,
+        "proteinG": 25,
+        "carbsG": 20,
+        "fatG": 50,
+        "fiberG": 6,
+        "servings": [
+            {
+                "label": "1 tbsp",
+                "grams": 16
+            }
+        ]
+    },
+    {
+        "slug": "chia_seeds",
+        "name": "Chia seeds",
+        "aliases": [
+            "chia"
+        ],
+        "category": "nuts_seeds",
+        "dietType": "vegan",
+        "allergens": [],
+        "calories": 486,
+        "proteinG": 16.5,
+        "carbsG": 42.1,
+        "fatG": 30.7,
+        "fiberG": 34.4,
+        "servings": [
+            {
+                "label": "1 tbsp",
+                "grams": 12
+            }
+        ]
+    },
+    {
+        "slug": "ghee",
+        "name": "Ghee",
+        "aliases": [
+            "clarified butter"
+        ],
+        "category": "fats",
+        "dietType": "vegetarian",
+        "allergens": [
+            "milk"
+        ],
+        "calories": 900,
+        "proteinG": 0,
+        "carbsG": 0,
+        "fatG": 100,
+        "fiberG": 0,
+        "servings": [
+            {
+                "label": "1 tsp",
+                "grams": 5
+            }
+        ]
+    },
+    {
+        "slug": "cooking_oil",
+        "name": "Cooking oil",
+        "aliases": [
+            "oil",
+            "sunflower oil",
+            "mustard oil"
+        ],
+        "category": "fats",
+        "dietType": "vegan",
+        "allergens": [],
+        "calories": 884,
+        "proteinG": 0,
+        "carbsG": 0,
+        "fatG": 100,
+        "fiberG": 0,
+        "servings": [
+            {
+                "label": "1 tsp",
+                "grams": 5
+            }
+        ]
+    },
+    {
+        "slug": "sugar",
+        "name": "Sugar",
+        "aliases": [
+            "chini"
+        ],
+        "category": "sweeteners",
+        "dietType": "vegan",
+        "allergens": [],
+        "calories": 387,
+        "proteinG": 0,
+        "carbsG": 100,
+        "fatG": 0,
+        "fiberG": 0,
+        "servings": [
+            {
+                "label": "1 tsp",
+                "grams": 4
+            }
+        ]
+    },
+    {
+        "slug": "makhana_roasted",
+        "name": "Makhana, roasted",
+        "aliases": [
+            "fox nuts",
+            "lotus seeds"
+        ],
+        "category": "snacks",
+        "dietType": "vegan",
+        "allergens": [],
+        "calories": 350,
+        "proteinG": 10,
+        "carbsG": 76,
+        "fatG": 0.5,
+        "fiberG": 14,
+        "servings": [
+            {
+                "label": "1 cup",
+                "grams": 30
+            }
+        ]
+    }
+]

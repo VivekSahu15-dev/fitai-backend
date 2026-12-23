@@ -1,0 +1,537 @@
+[
+    {
+        "slug": "masala_oats_bowl",
+        "title": "Masala oats bowl",
+        "description": "A savoury oats breakfast with spinach and tomato.",
+        "mealType": [
+            "breakfast"
+        ],
+        "prepMinutes": 5,
+        "cookMinutes": 10,
+        "servings": 1,
+        "tags": [
+            "high_fibre"
+        ],
+        "ingredients": [
+            {
+                "food": "rolled_oats",
+                "grams": 40
+            },
+            {
+                "food": "spinach_cooked",
+                "grams": 50
+            },
+            {
+                "food": "onion",
+                "grams": 30,
+                "note": "chopped"
+            },
+            {
+                "food": "tomato",
+                "grams": 40,
+                "note": "chopped"
+            },
+            {
+                "food": "cooking_oil",
+                "grams": 5
+            }
+        ],
+        "steps": [
+            "Heat the oil and soften the onion and tomato.",
+            "Add the oats and 1.5 cups of water, with salt and spices to taste.",
+            "Stir in the spinach and cook for 5 minutes until thick."
+        ]
+    },
+    {
+        "slug": "besan_chilla_with_curd",
+        "title": "Besan chilla with curd",
+        "description": "Protein-rich gram flour pancakes with vegetables.",
+        "mealType": [
+            "breakfast",
+            "snack"
+        ],
+        "prepMinutes": 10,
+        "cookMinutes": 10,
+        "servings": 1,
+        "tags": [
+            "vegetarian_friendly"
+        ],
+        "ingredients": [
+            {
+                "food": "besan",
+                "grams": 50
+            },
+            {
+                "food": "onion",
+                "grams": 30,
+                "note": "chopped"
+            },
+            {
+                "food": "tomato",
+                "grams": 30,
+                "note": "chopped"
+            },
+            {
+                "food": "spinach_cooked",
+                "grams": 30
+            },
+            {
+                "food": "cooking_oil",
+                "grams": 5
+            },
+            {
+                "food": "curd_full_fat",
+                "grams": 100,
+                "note": "to serve"
+            }
+        ],
+        "steps": [
+            "Mix the besan with water into a smooth batter and add the vegetables and spices.",
+            "Cook thin pancakes on a lightly oiled pan until golden on both sides.",
+            "Serve hot with curd."
+        ]
+    },
+    {
+        "slug": "moong_dal_khichdi",
+        "title": "Moong dal khichdi",
+        "description": "Comforting one-pot rice and lentils with a little ghee.",
+        "mealType": [
+            "lunch",
+            "dinner"
+        ],
+        "prepMinutes": 10,
+        "cookMinutes": 25,
+        "servings": 1,
+        "tags": [
+            "light"
+        ],
+        "ingredients": [
+            {
+                "food": "white_rice_cooked",
+                "grams": 150
+            },
+            {
+                "food": "moong_dal_cooked",
+                "grams": 150
+            },
+            {
+                "food": "ghee",
+                "grams": 5
+            }
+        ],
+        "steps": [
+            "Pressure cook rice and moong dal together with turmeric and salt until soft.",
+            "Temper ghee with cumin and pour over the khichdi.",
+            "Serve warm."
+        ]
+    },
+    {
+        "slug": "paneer_bhurji_with_roti",
+        "title": "Paneer bhurji with roti",
+        "description": "Scrambled paneer with onion and tomato, served with two rotis.",
+        "mealType": [
+            "lunch",
+            "dinner"
+        ],
+        "prepMinutes": 10,
+        "cookMinutes": 10,
+        "servings": 1,
+        "tags": [
+            "high_protein"
+        ],
+        "ingredients": [
+            {
+                "food": "paneer",
+                "grams": 100,
+                "note": "crumbled"
+            },
+            {
+                "food": "onion",
+                "grams": 40,
+                "note": "chopped"
+            },
+            {
+                "food": "tomato",
+                "grams": 60,
+                "note": "chopped"
+            },
+            {
+                "food": "cooking_oil",
+                "grams": 5
+            },
+            {
+                "food": "whole_wheat_roti",
+                "grams": 80,
+                "note": "2 rotis"
+            }
+        ],
+        "steps": [
+            "Sauté the onion and tomato with spices in oil.",
+            "Add the crumbled paneer and cook for 3 minutes.",
+            "Serve with two rotis."
+        ]
+    },
+    {
+        "slug": "chicken_veg_rice_bowl",
+        "title": "Chicken and vegetable rice bowl",
+        "description": "Lean chicken with brown rice and sautéed vegetables.",
+        "mealType": [
+            "lunch",
+            "dinner"
+        ],
+        "prepMinutes": 10,
+        "cookMinutes": 20,
+        "servings": 1,
+        "tags": [
+            "high_protein",
+            "meal_prep"
+        ],
+        "ingredients": [
+            {
+                "food": "chicken_breast_cooked",
+                "grams": 150
+            },
+            {
+                "food": "brown_rice_cooked",
+                "grams": 150
+            },
+            {
+                "food": "mixed_veg_sabzi",
+                "grams": 100
+            },
+            {
+                "food": "cooking_oil",
+                "grams": 5
+            }
+        ],
+        "steps": [
+            "Season the chicken and sear it in a little oil until cooked through.",
+            "Warm the rice and vegetables.",
+            "Slice the chicken and serve over the rice with the vegetables."
+        ]
+    },
+    {
+        "slug": "egg_bhurji_roti_wrap",
+        "title": "Egg bhurji roti wrap",
+        "description": "Spicy scrambled eggs rolled in a roti.",
+        "mealType": [
+            "breakfast"
+        ],
+        "prepMinutes": 5,
+        "cookMinutes": 8,
+        "servings": 1,
+        "tags": [
+            "high_protein"
+        ],
+        "ingredients": [
+            {
+                "food": "egg_boiled",
+                "grams": 100,
+                "note": "2 eggs, scrambled fresh"
+            },
+            {
+                "food": "onion",
+                "grams": 30,
+                "note": "chopped"
+            },
+            {
+                "food": "tomato",
+                "grams": 30,
+                "note": "chopped"
+            },
+            {
+                "food": "cooking_oil",
+                "grams": 5
+            },
+            {
+                "food": "whole_wheat_roti",
+                "grams": 40
+            }
+        ],
+        "steps": [
+            "Sauté the onion and tomato with spices.",
+            "Add the beaten eggs and scramble until set.",
+            "Roll in a warm roti."
+        ]
+    },
+    {
+        "slug": "rajma_chawal",
+        "title": "Rajma chawal",
+        "description": "Classic kidney bean curry with steamed rice.",
+        "mealType": [
+            "lunch"
+        ],
+        "prepMinutes": 10,
+        "cookMinutes": 30,
+        "servings": 1,
+        "tags": [
+            "high_fibre"
+        ],
+        "ingredients": [
+            {
+                "food": "rajma_boiled",
+                "grams": 150
+            },
+            {
+                "food": "white_rice_cooked",
+                "grams": 150
+            },
+            {
+                "food": "onion",
+                "grams": 30,
+                "note": "chopped"
+            },
+            {
+                "food": "cooking_oil",
+                "grams": 5
+            }
+        ],
+        "steps": [
+            "Cook onion in oil with spices into a masala.",
+            "Add boiled rajma and simmer for 15 minutes.",
+            "Serve over steamed rice."
+        ]
+    },
+    {
+        "slug": "chana_salad",
+        "title": "Chana salad",
+        "description": "Fresh chickpea salad with cucumber, tomato and onion.",
+        "mealType": [
+            "snack",
+            "lunch"
+        ],
+        "prepMinutes": 10,
+        "cookMinutes": 0,
+        "servings": 1,
+        "tags": [
+            "no_cook",
+            "high_fibre"
+        ],
+        "ingredients": [
+            {
+                "food": "chana_boiled",
+                "grams": 120
+            },
+            {
+                "food": "cucumber",
+                "grams": 60,
+                "note": "diced"
+            },
+            {
+                "food": "onion",
+                "grams": 30,
+                "note": "diced"
+            },
+            {
+                "food": "tomato",
+                "grams": 50,
+                "note": "diced"
+            }
+        ],
+        "steps": [
+            "Mix all ingredients in a bowl.",
+            "Season with lemon juice, chaat masala and salt."
+        ]
+    },
+    {
+        "slug": "greek_yogurt_banana_bowl",
+        "title": "Greek yogurt banana bowl",
+        "description": "Creamy yogurt with banana and almonds.",
+        "mealType": [
+            "breakfast",
+            "snack"
+        ],
+        "prepMinutes": 3,
+        "cookMinutes": 0,
+        "servings": 1,
+        "tags": [
+            "no_cook",
+            "high_protein"
+        ],
+        "ingredients": [
+            {
+                "food": "greek_yogurt_plain",
+                "grams": 150
+            },
+            {
+                "food": "banana",
+                "grams": 100,
+                "note": "sliced"
+            },
+            {
+                "food": "almonds",
+                "grams": 12,
+                "note": "chopped"
+            }
+        ],
+        "steps": [
+            "Spoon the yogurt into a bowl.",
+            "Top with banana slices and chopped almonds."
+        ]
+    },
+    {
+        "slug": "soya_chunk_curry_rice",
+        "title": "Soya chunk curry with rice",
+        "description": "High-protein vegan curry with steamed rice.",
+        "mealType": [
+            "lunch",
+            "dinner"
+        ],
+        "prepMinutes": 10,
+        "cookMinutes": 20,
+        "servings": 1,
+        "tags": [
+            "high_protein"
+        ],
+        "ingredients": [
+            {
+                "food": "soya_chunks_dry",
+                "grams": 30
+            },
+            {
+                "food": "onion",
+                "grams": 40,
+                "note": "chopped"
+            },
+            {
+                "food": "tomato",
+                "grams": 60,
+                "note": "chopped"
+            },
+            {
+                "food": "cooking_oil",
+                "grams": 6
+            },
+            {
+                "food": "white_rice_cooked",
+                "grams": 150
+            }
+        ],
+        "steps": [
+            "Soak the soya chunks in hot water, then squeeze out the water.",
+            "Cook onion and tomato with spices in oil into a thick masala.",
+            "Add the soya chunks and simmer for 10 minutes.",
+            "Serve with steamed rice."
+        ]
+    },
+    {
+        "slug": "peanut_butter_banana_toast",
+        "title": "Peanut butter banana toast",
+        "description": "Quick toast with peanut butter and banana.",
+        "mealType": [
+            "breakfast",
+            "snack"
+        ],
+        "prepMinutes": 5,
+        "cookMinutes": 2,
+        "servings": 1,
+        "tags": [
+            "quick"
+        ],
+        "ingredients": [
+            {
+                "food": "whole_wheat_bread",
+                "grams": 56,
+                "note": "2 slices"
+            },
+            {
+                "food": "peanut_butter",
+                "grams": 16
+            },
+            {
+                "food": "banana",
+                "grams": 60,
+                "note": "sliced"
+            }
+        ],
+        "steps": [
+            "Toast the bread.",
+            "Spread the peanut butter and top with banana slices."
+        ]
+    },
+    {
+        "slug": "sprouts_chaat",
+        "title": "Sprouts chaat",
+        "description": "Crunchy moong sprouts with fresh vegetables.",
+        "mealType": [
+            "snack"
+        ],
+        "prepMinutes": 10,
+        "cookMinutes": 0,
+        "servings": 1,
+        "tags": [
+            "no_cook",
+            "low_calorie"
+        ],
+        "ingredients": [
+            {
+                "food": "moong_sprouts",
+                "grams": 100
+            },
+            {
+                "food": "cucumber",
+                "grams": 40,
+                "note": "diced"
+            },
+            {
+                "food": "tomato",
+                "grams": 40,
+                "note": "diced"
+            },
+            {
+                "food": "onion",
+                "grams": 20,
+                "note": "diced"
+            }
+        ],
+        "steps": [
+            "Combine everything in a bowl.",
+            "Add lemon juice, chaat masala and salt, then toss."
+        ]
+    },
+    {
+        "slug": "egg_white_veg_omelette",
+        "title": "Egg white vegetable omelette",
+        "description": "Light, high-protein omelette with vegetables and a slice of toast.",
+        "mealType": [
+            "breakfast"
+        ],
+        "prepMinutes": 5,
+        "cookMinutes": 7,
+        "servings": 1,
+        "tags": [
+            "high_protein",
+            "low_calorie"
+        ],
+        "ingredients": [
+            {
+                "food": "egg_white",
+                "grams": 132,
+                "note": "4 whites"
+            },
+            {
+                "food": "onion",
+                "grams": 30,
+                "note": "chopped"
+            },
+            {
+                "food": "tomato",
+                "grams": 30,
+                "note": "chopped"
+            },
+            {
+                "food": "cooking_oil",
+                "grams": 4
+            },
+            {
+                "food": "whole_wheat_bread",
+                "grams": 28
+            }
+        ],
+        "steps": [
+            "Whisk the egg whites with salt and pepper.",
+            "Cook with the vegetables in a lightly oiled pan until set.",
+            "Serve with toast."
+        ]
+    }
+]

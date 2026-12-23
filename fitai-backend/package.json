@@ -8,7 +8,9 @@
     "build": "tsc",
     "start": "node dist/server.js",
     "typecheck": "tsc --noEmit",
-    "test": "vitest run"
+    "test": "vitest run",
+    "import:exercises": "tsx scripts/import-exercises.ts",
+    "seed:content": "tsx scripts/seed-content.ts"
   },
   "keywords": [],
   "author": "",
