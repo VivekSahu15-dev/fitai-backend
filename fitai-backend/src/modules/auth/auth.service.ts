@@ -9,24 +9,65 @@ const LOCK_MINUTES = 15;
 export interface AuthResult {
   session: { accessToken: string; refreshToken: string; expiresAt: number };
   user: { id: string; email: string };
+  onboardingCompleted: boolean;
 }
 
-async function findUserByEmail(email: string): Promise<{ id: string; email: string } | null> {
-  const { data, error } = await db.from('profiles').select('id, email').eq('email', email).maybeSingle();
+interface UserRow {
+  id: string;
+  email: string;
+  email_verified_at: string | null;
+}
+
+async function findUserByEmail(email: string): Promise<UserRow | null> {
+  const { data, error } = await db
+    .from('profiles')
+    .select('id, email, email_verified_at')
+    .eq('email', email)
+    .maybeSingle();
   if (error) throw error;
   return data;
 }
 
-async function isEmailVerified(userId: string): Promise<boolean> {
-  const { data, error } = await db.auth.admin.getUserById(userId);
+async function hasUserDetails(userId: string): Promise<boolean> {
+  const { data, error } = await db.from('user_details').select('user_id').eq('user_id', userId).maybeSingle();
   if (error) throw error;
-  return !!data.user?.email_confirmed_at;
+  return !!data;
+}
+
+async function markEmailVerified(userId: string) {
+  const { error } = await db
+    .from('profiles')
+    .update({ email_verified_at: new Date().toISOString() })
+    .eq('id', userId);
+  if (error) throw error;
+}
+
+/**
+ * Creates the account: a Supabase auth user (no password stored there) plus our own
+ * password hash. Passwords are checked by us, so OTP can't be skipped through Supabase.
+ */
+async function createAccount(email: string, password: string): Promise<{ id: string }> {
+  const { data, error } = await db.auth.admin.createUser({ email, email_confirm: true });
+  if (error) {
+    if (error.code === 'email_exists') {
+      throw new AppError(409, 'EMAIL_EXISTS', 'An account with this email already exists. Try logging in.');
+    }
+    throw error;
+  }
+
+  const { error: credError } = await db
+    .from('credentials')
+    .insert({ user_id: data.user.id, password_hash: await hashPassword(password) });
+  if (credError) {
+    await db.auth.admin.deleteUser(data.user.id); // don't leave a half-created account behind
+    throw credError;
+  }
+  return { id: data.user.id };
 }
 
 /**
  * Creates a Supabase session for a user whose identity we have already verified
- * (password + OTP, or biometric signature). Supabase never holds a password for
- * these users, so this is the only way a session can be created.
+ * (signup, password + OTP, or biometric signature).
  */
 export async function createSessionForUser(user: { id: string; email: string }): Promise<AuthResult> {
   const { data: link, error } = await db.auth.admin.generateLink({ type: 'magiclink', email: user.email });
@@ -45,55 +86,20 @@ export async function createSessionForUser(user: { id: string; email: string }):
       refreshToken: data.session.refresh_token,
       expiresAt: data.session.expires_at ?? 0,
     },
-    user,
+    user: { id: user.id, email: user.email },
+    onboardingCompleted: await hasUserDetails(user.id),
   };
 }
 
 /* ---------------------------- signup ---------------------------- */
 
-export async function signup(email: string, password: string) {
-  let userId: string;
-
-  const existing = await findUserByEmail(email);
-  if (existing) {
-    if (await isEmailVerified(existing.id)) {
-      throw new AppError(409, 'EMAIL_EXISTS', 'An account with this email already exists. Try logging in.');
-    }
-    userId = existing.id; // abandoned signup: the newest attempt replaces the old password
-  } else {
-    // No password is stored in Supabase Auth: passwords are checked by us (see credentials table)
-    const { data, error } = await db.auth.admin.createUser({ email, email_confirm: false });
-    if (error) {
-      if (error.code === 'email_exists') {
-        throw new AppError(409, 'EMAIL_EXISTS', 'An account with this email already exists. Try logging in.');
-      }
-      throw error;
-    }
-    userId = data.user.id;
+// No OTP here. The email is verified by the first successful OTP login.
+export async function signup(email: string, password: string): Promise<AuthResult> {
+  if (await findUserByEmail(email)) {
+    throw new AppError(409, 'EMAIL_EXISTS', 'An account with this email already exists. Try logging in.');
   }
-
-  const { error } = await db.from('credentials').upsert({
-    user_id: userId,
-    password_hash: await hashPassword(password),
-    failed_attempts: 0,
-    locked_until: null,
-    updated_at: new Date().toISOString(),
-  });
-  if (error) throw error;
-
-  await issueOtp(userId, email, 'signup');
-}
-
-export async function verifySignup(email: string, code: string): Promise<AuthResult> {
-  const user = await findUserByEmail(email);
-  if (!user) throw invalidOtp();
-
-  await verifyOtp(user.id, 'signup', code);
-
-  const { error } = await db.auth.admin.updateUserById(user.id, { email_confirm: true });
-  if (error) throw error;
-
-  return createSessionForUser(user);
+  const account = await createAccount(email, password);
+  return createSessionForUser({ id: account.id, email });
 }
 
 /* ----------------------------- login ---------------------------- */
@@ -132,11 +138,6 @@ export async function login(email: string, password: string) {
     await db.from('credentials').update({ failed_attempts: 0, locked_until: null }).eq('user_id', user.id);
   }
 
-  if (!(await isEmailVerified(user.id))) {
-    await issueOtp(user.id, user.email, 'signup');
-    throw new AppError(403, 'EMAIL_NOT_VERIFIED', 'Please verify your email first. We sent you a new code.');
-  }
-
   await issueOtp(user.id, user.email, 'login');
 }
 
@@ -145,7 +146,51 @@ export async function verifyLogin(email: string, code: string): Promise<AuthResu
   if (!user) throw invalidOtp();
 
   await verifyOtp(user.id, 'login', code);
+  if (!user.email_verified_at) await markEmailVerified(user.id); // first OTP login proves the email is theirs
+
   return createSessionForUser(user);
+}
+
+/* ------------------------- password reset ------------------------ */
+
+export async function forgotPassword(email: string) {
+  const user = await findUserByEmail(email);
+  if (!user) return; // same response either way, so emails can't be discovered
+
+  try {
+    await issueOtp(user.id, user.email, 'reset');
+  } catch (err) {
+    if (err instanceof AppError && ['OTP_COOLDOWN', 'OTP_LIMIT', 'EMAIL_FAILED'].includes(err.code)) return;
+    throw err;
+  }
+}
+
+export async function resetPassword(email: string, code: string, newPassword: string) {
+  const user = await findUserByEmail(email);
+  if (!user) throw invalidOtp();
+
+  await verifyOtp(user.id, 'reset', code);
+
+  if (!user.email_verified_at) {
+    // This account never completed an OTP login, so someone else may have created it with this
+    // email. The real owner just proved they control the inbox: start from a clean account.
+    const { error } = await db.auth.admin.deleteUser(user.id);
+    if (error) throw error;
+    const account = await createAccount(email, newPassword);
+    await markEmailVerified(account.id);
+    return;
+  }
+
+  const { error } = await db
+    .from('credentials')
+    .update({
+      password_hash: await hashPassword(newPassword),
+      failed_attempts: 0,
+      locked_until: null,
+      updated_at: new Date().toISOString(),
+    })
+    .eq('user_id', user.id);
+  if (error) throw error;
 }
 
 /* ---------------------------- session --------------------------- */
@@ -165,8 +210,18 @@ export async function logout(accessToken: string) {
   await db.auth.admin.signOut(accessToken, 'local');
 }
 
-export async function getProfile(userId: string) {
-  const { data, error } = await db.from('profiles').select('id, email, created_at').eq('id', userId).single();
+export async function getAccount(userId: string) {
+  const { data, error } = await db
+    .from('profiles')
+    .select('id, email, email_verified_at, created_at')
+    .eq('id', userId)
+    .single();
   if (error) throw error;
-  return { id: data.id, email: data.email, createdAt: data.created_at };
+  return {
+    id: data.id,
+    email: data.email,
+    emailVerified: !!data.email_verified_at,
+    createdAt: data.created_at,
+    onboardingCompleted: await hasUserDetails(userId),
+  };
 }

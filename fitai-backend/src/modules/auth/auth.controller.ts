@@ -4,12 +4,7 @@ import * as auth from './auth.service';
 import * as biometric from './biometric.service';
 
 export const signup = async (req: Request, res: Response) => {
-  await auth.signup(req.body.email, req.body.password);
-  res.status(201).json({ email: req.body.email, otpExpiresInSeconds: OTP_TTL_SECONDS });
-};
-
-export const verifySignup = async (req: Request, res: Response) => {
-  res.json(await auth.verifySignup(req.body.email, req.body.code));
+  res.status(201).json(await auth.signup(req.body.email, req.body.password));
 };
 
 export const login = async (req: Request, res: Response) => {
@@ -19,6 +14,16 @@ export const login = async (req: Request, res: Response) => {
 
 export const verifyLogin = async (req: Request, res: Response) => {
   res.json(await auth.verifyLogin(req.body.email, req.body.code));
+};
+
+export const forgotPassword = async (req: Request, res: Response) => {
+  await auth.forgotPassword(req.body.email);
+  res.json({ message: 'If an account exists for this email, a code has been sent.', otpExpiresInSeconds: OTP_TTL_SECONDS });
+};
+
+export const resetPassword = async (req: Request, res: Response) => {
+  await auth.resetPassword(req.body.email, req.body.code, req.body.password);
+  res.json({ message: 'Password updated. You can now log in.' });
 };
 
 export const refresh = async (req: Request, res: Response) => {
@@ -31,7 +36,7 @@ export const logout = async (req: Request, res: Response) => {
 };
 
 export const me = async (req: Request, res: Response) => {
-  res.json(await auth.getProfile(req.user!.id));
+  res.json(await auth.getAccount(req.user!.id));
 };
 
 export const biometricEnroll = async (req: Request, res: Response) => {

@@ -3,8 +3,9 @@ import { env } from '../../config/env';
 import { supabaseAdmin as db } from '../../config/supabase';
 import { AppError } from '../../lib/errors';
 import { sendOtpEmail } from '../../lib/mailer';
+import { logger } from '../../lib/logger';
 
-export type OtpPurpose = 'signup' | 'login';
+export type OtpPurpose = 'login' | 'reset';
 
 export const OTP_TTL_SECONDS = 10 * 60;
 const MAX_ATTEMPTS = 5;
@@ -62,11 +63,12 @@ export async function issueOtp(userId: string, email: string, purpose: OtpPurpos
   });
   if (insertError) throw insertError;
 
-  try {
+   try {
     await sendOtpEmail(email, code, purpose, OTP_TTL_SECONDS / 60);
   } catch (err) {
+    logger.error({ err }, 'Failed to send OTP email');
     await db.from('auth_otps').delete().eq('id', id);
-    throw new AppError(502, 'EMAIL_FAILED', 'We could not send the email. Please try again.', undefined);
+    throw new AppError(502, 'EMAIL_FAILED', 'We could not send the email. Please try again.');
   }
 }
 

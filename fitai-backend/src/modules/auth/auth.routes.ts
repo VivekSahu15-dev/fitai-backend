@@ -3,16 +3,17 @@ import { requireAuth } from '../../middleware/auth';
 import { validate } from '../../middleware/validate';
 import * as c from './auth.controller';
 import {
-  biometricChallengeSchema, biometricEnrollSchema, biometricLoginSchema,
-  loginSchema, refreshSchema, signupSchema, verifyOtpSchema,
+  biometricChallengeSchema, biometricEnrollSchema, biometricLoginSchema, forgotPasswordSchema,
+  loginSchema, refreshSchema, resetPasswordSchema, signupSchema, verifyOtpSchema,
 } from './auth.schemas';
 
 const router = Router();
 
 router.post('/signup', validate(signupSchema), c.signup);
-router.post('/signup/verify', validate(verifyOtpSchema), c.verifySignup);
 router.post('/login', validate(loginSchema), c.login);
 router.post('/login/verify', validate(verifyOtpSchema), c.verifyLogin);
+router.post('/password/forgot', validate(forgotPasswordSchema), c.forgotPassword);
+router.post('/password/reset', validate(resetPasswordSchema), c.resetPassword);
 router.post('/refresh', validate(refreshSchema), c.refresh);
 router.post('/logout', requireAuth, c.logout);
 router.get('/me', requireAuth, c.me);
