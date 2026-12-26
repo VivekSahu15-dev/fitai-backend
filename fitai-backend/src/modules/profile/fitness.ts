@@ -39,8 +39,7 @@ const GOAL_ADJUSTMENT: Record<Goal, number> = { build_muscle: 0.1, lose_fat: -0.
 // Protein in grams per kg of body weight
 const PROTEIN_PER_KG: Record<Goal, number> = { build_muscle: 2.0, lose_fat: 2.0, maintain: 1.6, get_fitter: 1.4 };
 
-const CALORIE_FLOOR: Record<Gender, number> = { male: 1500, female: 1200, other: 1350 };
-
+export const CALORIE_FLOOR: Record<Gender, number> = { male: 1500, female: 1200, other: 1350 };
 const roundTo = (value: number, step: number) => Math.round(value / step) * step;
 
 function bmiCategory(bmi: number) {
